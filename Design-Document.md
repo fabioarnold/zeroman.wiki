@@ -11,19 +11,20 @@ The game should feature as little violence as possible. There will be no shootin
 * New Game or Continue option
 
 # Main Quest
-* Beat the four robot masters in arbitrary order
+* Beat the three robot masters in arbitrary order
 * There's a selection screen with portraits of the robot masters
 * There are checkpoints in the stages where progress is saved
 * Infinite lives
 
 ## Robot master #1
-(To be determined)
+* Gopher Man
+* Gopher land
 
 ## Robot master #2
-(To be determined)
+* Crab Man
+* the beach
 
 ## Robot master #3
-(To be determined)
+* V Man
+* Hype City
 
-## Robot master #4
-(To be determined)
