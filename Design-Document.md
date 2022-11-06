@@ -22,7 +22,7 @@ The game should feature as little violence as possible. There will be no shootin
 
 ## Robot master #2
 * Crab Man
-* the beach
+* The beach
 
 ## Robot master #3
 * V Man
